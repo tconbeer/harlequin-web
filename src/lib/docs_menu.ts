@@ -177,6 +177,11 @@ export const docsMenu: DocsMenuItem[] = [
         slug: "h2",
         repo: "clang-engineer/harlequin-h2",
       },
+      {
+        title: "Adapter: SQLite over SSH",
+        slug: "sqlite-ssh",
+        repo: "lexo13/harlequin-sqlite-ssh",
+      },
     ],
   },
   {
